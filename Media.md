@@ -7,3 +7,5 @@
 
 [Technical Evangelism as the voice of building, shipping, and operationalizing better software](https://www.gun.io/frontier/2019/episode-52)
 
+[How to be a developer advocate without being an Instagram model](https://shows.pippa.io/frontier/episodes/how-to-be-a-developer-advocate-without-being-an-instagram-mo)
+
