@@ -54,11 +54,19 @@
 
 [39 Online Community Stats You Should Know in 2019](https://blog.higherlogic.com/online-community-stats-you-should-know)
 
+[Best practices for community engagement](https://www.raphkoster.com/2019/02/11/best-practices-for-community-engagement/)
+
 ### Personal Stories
 
 [A day in the life of a Developer Advocate for Google Cloud Platform](https://medium.com/google-cloud/a-day-in-the-life-of-a-developer-advocate-for-google-cloud-platform-fe681c8645cf)
 
 [One Year as A Developer Advocate](https://www.compoundtheory.com/one-year-as-a-developer-advocate/)
+
+### Conferences
+
+[The Ultimate Guide To Memorable Tech Talks](https://medium.com/@nnja/the-ultimate-guide-to-memorable-tech-talks-e7c350778d4b)
+
+[Things not to say on stage at a tech event](https://christianheilmann.com/2016/07/06/things-not-to-say-on-stage-at-a-tech-event/)
 
 
 ----------------------
