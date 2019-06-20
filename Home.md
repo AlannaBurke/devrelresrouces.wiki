@@ -1,1 +1,1 @@
-Welcome to the devrelresrouces wiki!
+I made this wiki for myself and others as a a compilation of resources for the field I'm looking to steer my career into. 
