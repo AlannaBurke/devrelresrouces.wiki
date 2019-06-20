@@ -2,6 +2,8 @@
 
 [What is DevRel?](https://blog.vanillaforums.com/developer-relations-what-is-devrel)
 
+[What Is Developer Relations (And Why Should You Care?)](https://www.marythengvall.com/blog/2019/5/22/what-is-developer-relations-and-why-should-you-care?)
+
 [The Truth About DevRel & How To Make It Work](https://openviewpartners.com/blog/the-truth-about-devrel-how-to-make-it-work/)
 
 [KPIs and metrics for DevRel Programs](https://blog.bitergia.com/2019/05/28/kpis-and-metrics-for-devrel-programs/)
@@ -10,7 +12,12 @@
 
 [An agile community strategy — or how to use OKRs to say no and stay focused](https://blog.cscce.aaas.org/an-agile-community-strategy-or-how-to-use-okrs-to-say-no-and-stay-focused/)
 
+[Newbie Myth Busting: 13 Assumptions About Community Management](https://cmxhub.com/newbie-myth-busting-13-assumptions-about-community-management/)
 ## PDFs
-[State of Community Management 2019](https://communityroundtable.com/what-we-do/research/the-state-of-community-management/state-of-community-management-2019/) *form required to download
+[State of Community Management 2019](https://communityroundtable.com/what-we-do/research/the-state-of-community-management/state-of-community-management-2019/)* 
+
+[2019 Edition of the Community Maturity Model](https://communityroundtable.com/best-practices/2019-edition-of-the-community-maturity-model/)
+
+*form required to download
 
 
