@@ -16,6 +16,8 @@
 
 [Developer Relations: (More Than) The Art Of Talking Good](https://emilyfreeman.io/blog/developer-relations-more-than-the-art-of-talking-good)
 
+[DevRel and the Increasing Popularity of the Developer Advocate](https://thenewstack.io/devrel-and-the-increasing-popularity-of-the-developer-advocate/)
+
 ### Metrics and Marketing
 
 [KPIs and metrics for DevRel Programs](https://blog.bitergia.com/2019/05/28/kpis-and-metrics-for-devrel-programs/)
