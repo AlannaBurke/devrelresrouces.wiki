@@ -8,6 +8,8 @@
 
 [What the heck is a Developer Advocate?](https://medium.com/free-code-camp/what-the-heck-is-a-developer-advocate-87ab4faccfc4)
 
+[Defining Developer Relations](https://www.leggetter.co.uk/2016/02/03/defining-developer-relations.html)
+
 [The Truth About DevRel & How To Make It Work](https://openviewpartners.com/blog/the-truth-about-devrel-how-to-make-it-work/)
 
 [The four pillars of developer relations](https://devrel.net/strategy-and-metrics/the-four-pillars-of-developer-relations)
@@ -17,6 +19,8 @@
 [Developer Relations: (More Than) The Art Of Talking Good](https://emilyfreeman.io/blog/developer-relations-more-than-the-art-of-talking-good)
 
 [DevRel and the Increasing Popularity of the Developer Advocate](https://thenewstack.io/devrel-and-the-increasing-popularity-of-the-developer-advocate/)
+
+[A Developer Relations Bill of Rights](https://medium.com/glitch/a-developer-relations-bill-of-rights-21381920e273)
 
 ### Metrics and Marketing
 
@@ -33,6 +37,8 @@
 [Why does a DevRel need more than marketing analytics tools?](https://blog.bitergia.com/2019/02/19/why-does-a-devrel-need-more-than-marketing-analytics-tools/)
 
 [Is Glitch a Developer Advocate’s best friend?](https://hackernoon.com/is-glitch-developer-advocates-best-friend-b91af5b57656)
+
+[Are you practicing - or considering practicing - Developer Evangelism or Advocacy?](https://leggetter.github.io/devrelometer/)
 
 ### Careers
 
