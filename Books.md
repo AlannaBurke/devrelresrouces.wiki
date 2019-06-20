@@ -7,3 +7,8 @@
 [Buzzing Communities: How to Build Bigger, Better, and More Active Online Communities](https://www.amazon.com/dp/0988359901/?coliid=I1EP1U2XABLXO6&colid=Q6MQZH8T8M7Y&psc=1&ref_=lv_ov_lig_dp_it)
 
 [Community: The Structure of Belonging ](https://www.amazon.com/Community-Structure-Belonging-Peter-Block/dp/1523095563/ref=cm_wl_huc_item)
+
+[Developer Evangelism](http://developer-evangelism.com/)
+
+[The Art of Community](https://www.jonobacon.com/books/artofcommunity/)
+
