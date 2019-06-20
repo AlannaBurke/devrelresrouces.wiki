@@ -15,3 +15,6 @@
 
 ## Videos
 
+[Reactive versus proactive strategies for developer relations -Jessica West](https://www.youtube.com/watch?v=zRvruORDsiw)
+
+
