@@ -8,6 +8,8 @@
 
 [The Truth About DevRel & How To Make It Work](https://openviewpartners.com/blog/the-truth-about-devrel-how-to-make-it-work/)
 
+[The four pillars of developer relations](https://devrel.net/strategy-and-metrics/the-four-pillars-of-developer-relations)
+
 [A day in the life of a Developer Advocate for Google Cloud Platform](https://medium.com/google-cloud/a-day-in-the-life-of-a-developer-advocate-for-google-cloud-platform-fe681c8645cf)
 
 [KPIs and metrics for DevRel Programs](https://blog.bitergia.com/2019/05/28/kpis-and-metrics-for-devrel-programs/)
