@@ -1,0 +1,7 @@
+:books: [The Business Value of Developer Relations: How and Why Technical Communities Are Key To Your Success](https://www.amazon.com/dp/1484237471/?coliid=I279CPB3ZRMWIG&colid=Q6MQZH8T8M7Y&psc=1&ref_=lv_ov_lig_dp_it)
+
+:books: [The Community Manager's Playbook: How to Build Brand Awareness and Customer Engagement](https://www.amazon.com/dp/1430249951/?coliid=I3MMG5UCZAUH93&colid=Q6MQZH8T8M7Y&psc=1&ref_=lv_ov_lig_dp_it)
+
+:books: [Developer Marketing: The Essential Guide](https://www.amazon.com/dp/171774222X/?coliid=I128TW40I90I5W&colid=Q6MQZH8T8M7Y&psc=1&ref_=lv_ov_lig_dp_it)
+
+:books: [Buzzing Communities: How to Build Bigger, Better, and More Active Online Communities](https://www.amazon.com/dp/0988359901/?coliid=I1EP1U2XABLXO6&colid=Q6MQZH8T8M7Y&psc=1&ref_=lv_ov_lig_dp_it)
