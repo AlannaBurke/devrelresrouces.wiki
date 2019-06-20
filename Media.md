@@ -9,3 +9,4 @@
 
 [How to be a developer advocate without being an Instagram model](https://shows.pippa.io/frontier/episodes/how-to-be-a-developer-advocate-without-being-an-instagram-mo)
 
+[Developer Relations and Community with Chloe Condon, Jono Bacon, and Mary Thengvall](https://theelasticast.com/episodes/0014-community/)
