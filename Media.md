@@ -1,4 +1,8 @@
 ## Podcasts
+
+[Community Pulse](http://communitypulse.io/)    
+[DevRel Radio](http://devrelrad.io/)
+
 [Microsoft's Chloe Condon On all Things Developer Advocacy](https://player.fm/series/the-new-stack-makers/microsofts-chloe-condon-on-all-things-developer-advocacy)
 
 [Phil Hawksworth, Head of Developer Relations at Netlify](https://podcasts.apple.com/ie/podcast/season-1-episode-3-phil-hawksworth-head-developer-relations/id1436888604?i=1000425782085&utm_campaign=DevRel%2BWeekly&utm_medium=web&utm_source=DevRel_Weekly_66)
