@@ -82,3 +82,4 @@
 ## Websites
 
 [https://devrel.net/](https://devrel.net/)
+[https://devrelcollective.fun/](https://devrelcollective.fun/)
