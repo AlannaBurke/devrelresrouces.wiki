@@ -38,6 +38,8 @@
 
 [How to transition into a Developer Relations career](https://opensource.com/article/19/3/developer-relations-career)
 
+[Defining a career path for Developer Relations](https://slack.engineering/defining-a-career-path-for-developer-relations-cf70257352dd)
+
 ## PDFs
 [State of Community Management 2019](https://communityroundtable.com/what-we-do/research/the-state-of-community-management/state-of-community-management-2019/)* 
 
