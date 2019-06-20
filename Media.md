@@ -12,3 +12,6 @@
 [Developer Relations and Community with Chloe Condon, Jono Bacon, and Mary Thengvall](https://theelasticast.com/episodes/0014-community/)
 
 [Developer Relations and Tech Evangelism With Rachel Black of Lisk](https://dzone.com/articles/developer-relations-and-tech-evangelism-with-rache)
+
+## Videos
+
