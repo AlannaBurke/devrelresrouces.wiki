@@ -8,11 +8,24 @@
 
 [KPIs and metrics for DevRel Programs](https://blog.bitergia.com/2019/05/28/kpis-and-metrics-for-devrel-programs/)
 
+[KPI Community Basics: Part 1](https://blog.vanillaforums.com/community-kpi-basics-for-your-community-part-1)
+
+[KPI Community Basics: Part 2 - The ABCs of KPIs](https://blog.vanillaforums.com/kpi-community-basics-part-2-the-abcs-of-kpis)
+
 [Why does a DevRel need more than marketing analytics tools?](https://blog.bitergia.com/2019/02/19/why-does-a-devrel-need-more-than-marketing-analytics-tools/)
 
 [An agile community strategy — or how to use OKRs to say no and stay focused](https://blog.cscce.aaas.org/an-agile-community-strategy-or-how-to-use-okrs-to-say-no-and-stay-focused/)
 
 [Newbie Myth Busting: 13 Assumptions About Community Management](https://cmxhub.com/newbie-myth-busting-13-assumptions-about-community-management/)
+
+[How to Encourage Developer Community Collaboration from Day One](https://blog.vanillaforums.com/how-to-encourage-developer-community-collaboration-from-day-one)
+
+[How Dev Spaces Should Fit Into Your Developer Community Mix](https://blog.vanillaforums.com/how-dev-spaces-should-fit-into-your-developer-community-mix)
+
+[When to Join Developer Community Conversations and When to Lay Low](https://blog.vanillaforums.com/when-to-join-developer-community-conversations-and-when-to-lay-low)
+
+[5 Biggest DevRel Challenges (and how to mitigate them)](https://blog.vanillaforums.com/5-biggest-devrel-challenges-and-how-to-mitigate-them)
+
 ## PDFs
 [State of Community Management 2019](https://communityroundtable.com/what-we-do/research/the-state-of-community-management/state-of-community-management-2019/)* 
 
