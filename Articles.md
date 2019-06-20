@@ -36,6 +36,8 @@
 
 [Is Glitch a Developer Advocate’s best friend?](https://hackernoon.com/is-glitch-developer-advocates-best-friend-b91af5b57656)
 
+[How to transition into a Developer Relations career](https://opensource.com/article/19/3/developer-relations-career)
+
 ## PDFs
 [State of Community Management 2019](https://communityroundtable.com/what-we-do/research/the-state-of-community-management/state-of-community-management-2019/)* 
 
@@ -45,4 +47,6 @@
 
 *form required to download
 
+## Websites
 
+[https://devrel.net/](https://devrel.net/)
