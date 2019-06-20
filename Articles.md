@@ -1,3 +1,5 @@
+### General Developer Relations/Developer Advocacy
+
 [The Core Competencies of Developer Relations](https://medium.com/google-developers/the-core-competencies-of-developer-relations-f3e1c04c0f5b)  
 
 [What is DevRel?](https://blog.vanillaforums.com/developer-relations-what-is-devrel)
@@ -10,7 +12,11 @@
 
 [The four pillars of developer relations](https://devrel.net/strategy-and-metrics/the-four-pillars-of-developer-relations)
 
-[A day in the life of a Developer Advocate for Google Cloud Platform](https://medium.com/google-cloud/a-day-in-the-life-of-a-developer-advocate-for-google-cloud-platform-fe681c8645cf)
+[5 Biggest DevRel Challenges (and how to mitigate them)](https://blog.vanillaforums.com/5-biggest-devrel-challenges-and-how-to-mitigate-them)
+
+[Developer Relations: (More Than) The Art Of Talking Good](https://emilyfreeman.io/blog/developer-relations-more-than-the-art-of-talking-good)
+
+### Metrics and Marketing
 
 [KPIs and metrics for DevRel Programs](https://blog.bitergia.com/2019/05/28/kpis-and-metrics-for-devrel-programs/)
 
@@ -18,11 +24,21 @@
 
 [KPI Community Basics: Part 2 - The ABCs of KPIs](https://blog.vanillaforums.com/kpi-community-basics-part-2-the-abcs-of-kpis)
 
-[Why does a DevRel need more than marketing analytics tools?](https://blog.bitergia.com/2019/02/19/why-does-a-devrel-need-more-than-marketing-analytics-tools/)
-
 [An agile community strategy — or how to use OKRs to say no and stay focused](https://blog.cscce.aaas.org/an-agile-community-strategy-or-how-to-use-okrs-to-say-no-and-stay-focused/)
 
-[Newbie Myth Busting: 13 Assumptions About Community Management](https://cmxhub.com/newbie-myth-busting-13-assumptions-about-community-management/)
+### Tools
+
+[Why does a DevRel need more than marketing analytics tools?](https://blog.bitergia.com/2019/02/19/why-does-a-devrel-need-more-than-marketing-analytics-tools/)
+
+[Is Glitch a Developer Advocate’s best friend?](https://hackernoon.com/is-glitch-developer-advocates-best-friend-b91af5b57656)
+
+### Careers
+
+[How to transition into a Developer Relations career](https://opensource.com/article/19/3/developer-relations-career)
+
+[Defining a career path for Developer Relations](https://slack.engineering/defining-a-career-path-for-developer-relations-cf70257352dd)
+
+### Communities & Community Management
 
 [How to Encourage Developer Community Collaboration from Day One](https://blog.vanillaforums.com/how-to-encourage-developer-community-collaboration-from-day-one)
 
@@ -30,16 +46,20 @@
 
 [When to Join Developer Community Conversations and When to Lay Low](https://blog.vanillaforums.com/when-to-join-developer-community-conversations-and-when-to-lay-low)
 
-[5 Biggest DevRel Challenges (and how to mitigate them)](https://blog.vanillaforums.com/5-biggest-devrel-challenges-and-how-to-mitigate-them)
+[Newbie Myth Busting: 13 Assumptions About Community Management](https://cmxhub.com/newbie-myth-busting-13-assumptions-about-community-management/)
 
 [Ten networking strategies for community managers](https://medium.com/@raynamharris/ten-networking-strategies-for-community-managers-d8eed1acd040)
 
-[Is Glitch a Developer Advocate’s best friend?](https://hackernoon.com/is-glitch-developer-advocates-best-friend-b91af5b57656)
+[39 Online Community Stats You Should Know in 2019](https://blog.higherlogic.com/online-community-stats-you-should-know)
 
-[How to transition into a Developer Relations career](https://opensource.com/article/19/3/developer-relations-career)
+### Personal Stories
 
-[Defining a career path for Developer Relations](https://slack.engineering/defining-a-career-path-for-developer-relations-cf70257352dd)
+[A day in the life of a Developer Advocate for Google Cloud Platform](https://medium.com/google-cloud/a-day-in-the-life-of-a-developer-advocate-for-google-cloud-platform-fe681c8645cf)
 
+[One Year as A Developer Advocate](https://www.compoundtheory.com/one-year-as-a-developer-advocate/)
+
+
+----------------------
 ## PDFs
 [State of Community Management 2019](https://communityroundtable.com/what-we-do/research/the-state-of-community-management/state-of-community-management-2019/)* 
 
