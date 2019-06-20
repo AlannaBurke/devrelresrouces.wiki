@@ -4,7 +4,11 @@
 
 [What Is Developer Relations (And Why Should You Care?)](https://www.marythengvall.com/blog/2019/5/22/what-is-developer-relations-and-why-should-you-care?)
 
+[What the heck is a Developer Advocate?](https://medium.com/free-code-camp/what-the-heck-is-a-developer-advocate-87ab4faccfc4)
+
 [The Truth About DevRel & How To Make It Work](https://openviewpartners.com/blog/the-truth-about-devrel-how-to-make-it-work/)
+
+[A day in the life of a Developer Advocate for Google Cloud Platform](https://medium.com/google-cloud/a-day-in-the-life-of-a-developer-advocate-for-google-cloud-platform-fe681c8645cf)
 
 [KPIs and metrics for DevRel Programs](https://blog.bitergia.com/2019/05/28/kpis-and-metrics-for-devrel-programs/)
 
@@ -26,10 +30,16 @@
 
 [5 Biggest DevRel Challenges (and how to mitigate them)](https://blog.vanillaforums.com/5-biggest-devrel-challenges-and-how-to-mitigate-them)
 
+[Ten networking strategies for community managers](https://medium.com/@raynamharris/ten-networking-strategies-for-community-managers-d8eed1acd040)
+
+[Is Glitch a Developer Advocate’s best friend?](https://hackernoon.com/is-glitch-developer-advocates-best-friend-b91af5b57656)
+
 ## PDFs
 [State of Community Management 2019](https://communityroundtable.com/what-we-do/research/the-state-of-community-management/state-of-community-management-2019/)* 
 
 [2019 Edition of the Community Maturity Model](https://communityroundtable.com/best-practices/2019-edition-of-the-community-maturity-model/)
+
+[State of Developer Relations 2019](https://devrel.net/dev-rel/state-of-developer-relations-2019)*
 
 *form required to download
 
