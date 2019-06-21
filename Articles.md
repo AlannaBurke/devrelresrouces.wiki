@@ -48,6 +48,8 @@
 
 ### Communities & Community Management
 
+[Follow The North Star: Creating a Community Team Mission Statement](https://cmxhub.com/follow-the-north-star-creating-a-community-team-mission-statement/)
+
 [5 Key Community Strategy Principles](https://blog.underscore.vc/5-key-community-strategy-principles-79812ee0bebe)
 
 [The Value of The Top 0.00001% of Members](https://www.feverbee.com/topmembers/)
@@ -81,6 +83,10 @@
 ## Social Media
 
 [Are you showcasing diversity on social media?](https://quiip.com.au/are-you-showcasing-diversity-on-social-media/)
+
+## Misc
+
+[How open-source software took over the world](https://techcrunch.com/2019/01/12/how-open-source-software-took-over-the-world/)
 
 
 ----------------------
