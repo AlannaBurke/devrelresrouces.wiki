@@ -17,6 +17,10 @@
 
 [Developer Relations and Tech Evangelism With Rachel Black of Lisk](https://dzone.com/articles/developer-relations-and-tech-evangelism-with-rache)
 
+[The Role of Credibility in Community Management](http://www.communitysignal.com/the-role-of-credibility-in-community-management/)
+
+[(http://socialpros.libsyn.com/what-makes-real-people-care-about-your-social-media)What Makes Real People Care About Your Social Media]
+
 ## Videos
 
 [Reactive versus proactive strategies for developer relations -Jessica West](https://www.youtube.com/watch?v=zRvruORDsiw)
