@@ -23,6 +23,8 @@
 
 [The Art of Developer Relations](https://thenewstack.io/the-art-of-developer-relations/)
 
+[Developer Advocacy Roundtable](https://commandlineheroes.simplecast.com/episodes/e40a3b0d-7a9b329b)
+
 ## Videos
 
 [Reactive versus proactive strategies for developer relations -Jessica West](https://www.youtube.com/watch?v=zRvruORDsiw)
