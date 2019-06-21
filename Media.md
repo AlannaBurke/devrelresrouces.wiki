@@ -19,7 +19,7 @@
 
 [The Role of Credibility in Community Management](http://www.communitysignal.com/the-role-of-credibility-in-community-management/)
 
-[(http://socialpros.libsyn.com/what-makes-real-people-care-about-your-social-media)What Makes Real People Care About Your Social Media]
+[What Makes Real People Care About Your Social Media](http://socialpros.libsyn.com/what-makes-real-people-care-about-your-social-media)
 
 ## Videos
 
