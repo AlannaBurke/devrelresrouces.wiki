@@ -91,5 +91,6 @@
 
 ## Websites
 
-[https://devrel.net/](https://devrel.net/)
-[https://devrelcollective.fun/](https://devrelcollective.fun/)
+[https://devrel.net/](https://devrel.net/)     
+[https://devrelcollective.fun/](https://devrelcollective.fun/)    
+[http://www.seecfp.com/](http://www.seecfp.com/)
