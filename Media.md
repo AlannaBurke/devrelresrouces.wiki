@@ -31,4 +31,27 @@
 
 [Kicking the hornets’ nest](https://devrel.net/dev-rel/kicking-the-hornets-nest)
 
+[The intersection of developer relations and product management - Matt Bernier](https://www.youtube.com/watch?v=9MSRfmMwQ0w)
+
+[Developers: customer or partner? - Sam Machin at DevXcon 2018](https://www.youtube.com/watch?v=2F-wRT1doaY)
+
+[Developer secrets your customers want to tell you … if only you’ll listen -- Matt Asay at DevXcon](https://www.youtube.com/watch?v=MOWBQCC8-M8)
+
+[Making Your Code Examples Shine - Larry Ullman - Write the Docs Portland 2018](https://www.youtube.com/watch?v=td15D2BLa4c&t=626s)
+
+[Measuring the impact of your documentation - Liam Keegan](https://www.youtube.com/watch?v=48Ga-0_39-o)
+
+[Measuring developer relations: Rey Bango](https://www.youtube.com/watch?v=NRTUA0cSMnQ)
+
+[Building positive developer support experiences](https://www.youtube.com/watch?v=EWI8jMlT_Vc)
+
+[Write the Docs Portland 2017: Error Messages: Being Humble, Human, and Helpful... by Kate Voss](https://www.youtube.com/watch?v=gBBZUATL7Qo)
+
+[Open source events and business strategy - Leslie Hawthorn & Laura Czajkowski at DevXcon 2018](https://www.youtube.com/watch?v=jnidMExmIcc)
+
+[Building effective community leaders: a guide - Jono Bacon at DevXcon 2018](https://www.youtube.com/watch?v=PHHt1I0x8VM)
+
+[Brick by brick approach to developer experience: Cristiano Betta](https://www.youtube.com/watch?v=5Frzvrq52fs)
+
+[Connecting dev rel and product - Bear Douglas at DevXcon](https://www.youtube.com/watch?v=XJhwhC3bwkw)
 
