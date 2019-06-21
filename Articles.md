@@ -76,6 +76,8 @@
 
 [Best practices for community engagement](https://www.raphkoster.com/2019/02/11/best-practices-for-community-engagement/)
 
+[The 7P’s of Community — A Simple Framework for Building Belonging](https://cmxhub.com/the-7ps-of-community/)
+
 ### Personal Stories
 
 [A day in the life of a Developer Advocate for Google Cloud Platform](https://medium.com/google-cloud/a-day-in-the-life-of-a-developer-advocate-for-google-cloud-platform-fe681c8645cf)
