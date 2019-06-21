@@ -21,8 +21,12 @@
 
 [What Makes Real People Care About Your Social Media](http://socialpros.libsyn.com/what-makes-real-people-care-about-your-social-media)
 
+[The Art of Developer Relations](https://thenewstack.io/the-art-of-developer-relations/)
+
 ## Videos
 
 [Reactive versus proactive strategies for developer relations -Jessica West](https://www.youtube.com/watch?v=zRvruORDsiw)
+
+[Kicking the hornets’ nest](https://devrel.net/dev-rel/kicking-the-hornets-nest)
 
 
