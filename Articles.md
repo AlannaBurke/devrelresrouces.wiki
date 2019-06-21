@@ -48,6 +48,10 @@
 
 ### Communities & Community Management
 
+[5 Key Community Strategy Principles](https://blog.underscore.vc/5-key-community-strategy-principles-79812ee0bebe)
+
+[The Value of The Top 0.00001% of Members](https://www.feverbee.com/topmembers/)
+
 [How to Encourage Developer Community Collaboration from Day One](https://blog.vanillaforums.com/how-to-encourage-developer-community-collaboration-from-day-one)
 
 [How Dev Spaces Should Fit Into Your Developer Community Mix](https://blog.vanillaforums.com/how-dev-spaces-should-fit-into-your-developer-community-mix)
