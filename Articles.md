@@ -98,6 +98,8 @@
 
 [How open-source software took over the world](https://techcrunch.com/2019/01/12/how-open-source-software-took-over-the-world/)
 
+[The Best Practices for a Great Developer Experience (DX)](https://hackernoon.com/the-best-practices-for-a-great-developer-experience-dx-9036834382b0)
+
 
 ----------------------
 ## PDFs
