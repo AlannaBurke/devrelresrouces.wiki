@@ -22,6 +22,8 @@
 
 [A Developer Relations Bill of Rights](https://medium.com/glitch/a-developer-relations-bill-of-rights-21381920e273)
 
+[Developer Relations is Developer Enablement](https://medium.com/devrel-life/developer-relations-is-developer-enablement-2182fa7510e7)
+
 ### Metrics and Marketing
 
 [KPIs and metrics for DevRel Programs](https://blog.bitergia.com/2019/05/28/kpis-and-metrics-for-devrel-programs/)
@@ -31,6 +33,10 @@
 [KPI Community Basics: Part 2 - The ABCs of KPIs](https://blog.vanillaforums.com/kpi-community-basics-part-2-the-abcs-of-kpis)
 
 [An agile community strategy — or how to use OKRs to say no and stay focused](https://blog.cscce.aaas.org/an-agile-community-strategy-or-how-to-use-okrs-to-say-no-and-stay-focused/)
+
+[What to Measure and Why: How to Track Community Engagement](https://cmxhub.com/what-to-measure-and-why-how-to-track-community-engagement/)
+
+
 
 ### Tools
 
@@ -47,6 +53,8 @@
 [Defining a career path for Developer Relations](https://slack.engineering/defining-a-career-path-for-developer-relations-cf70257352dd)
 
 ### Communities & Community Management
+
+[Measure the Value of Contribution, Not the Value of Community](https://cmxhub.com/measure-the-value-of-contribution-not-the-value-of-community/)
 
 [Follow The North Star: Creating a Community Team Mission Statement](https://cmxhub.com/follow-the-north-star-creating-a-community-team-mission-statement/)
 
@@ -103,4 +111,5 @@
 
 [https://devrel.net/](https://devrel.net/)     
 [https://devrelcollective.fun/](https://devrelcollective.fun/)    
-[http://www.seecfp.com/](http://www.seecfp.com/)
+[http://www.seecfp.com/](http://www.seecfp.com/)    
+[https://medium.com/devrel-life](https://medium.com/devrel-life)    
