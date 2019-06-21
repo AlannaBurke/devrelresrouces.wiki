@@ -78,6 +78,10 @@
 
 [Things not to say on stage at a tech event](https://christianheilmann.com/2016/07/06/things-not-to-say-on-stage-at-a-tech-event/)
 
+## Social Media
+
+[Are you showcasing diversity on social media?](https://quiip.com.au/are-you-showcasing-diversity-on-social-media/)
+
 
 ----------------------
 ## PDFs
