@@ -1,9 +1,18 @@
 ## Podcasts
 
-[Community Pulse](http://communitypulse.io/)    
+[Community Pulse](http://communitypulse.io/) 
+   
 [DevRel Radio](http://devrelrad.io/)
 
+[Community Signal](http://www.communitysignal.com/)
+
+[The Community Roundtable](https://communityroundtable.com/tag/podcast/)
+
 ------
+[Podcast: SOCM 2019 Highlight – Communities Transform Organizations](https://communityroundtable.com/community-manager-role/podcast-socm-2019-highlight-communities-transform-organizations)
+
+[The Loot Chest That Launched a Career in Community Management](http://www.communitysignal.com/the-loot-chest-that-launched-a-career-in-community-management)
+
 [Phil Hawksworth, Head of Developer Relations at Netlify](https://podcasts.apple.com/ie/podcast/season-1-episode-3-phil-hawksworth-head-developer-relations/id1436888604?i=1000425782085)
 
 [The role of a developer advocate and how to be productive as a developer](https://developermelange.github.io/012-developer-advocates/)
