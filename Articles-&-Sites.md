@@ -40,6 +40,8 @@
 ### Diversity & Inclusion
 [Building Blocks for an Innovative and Inclusive Developer Community: Part 1](https://www.heavybit.com/library/blog/building-blocks-for-an-innovative-and-inclusive-developer-community-part-1/) | [Part 2](https://www.heavybit.com/library/blog/building-blocks-for-an-innovative-and-inclusive-developer-community-part-2/)
 
+[Are you showcasing diversity on social media?](https://quiip.com.au/are-you-showcasing-diversity-on-social-media/)
+
 
 ### Tools
 
@@ -105,9 +107,7 @@
 
 [Train the Trainer! A Collection of 50 Posts For You!](https://356labs.com/blog/train-the-trainer-collection-50-posts-for-you/)
 
-## Social Media
 
-[Are you showcasing diversity on social media?](https://quiip.com.au/are-you-showcasing-diversity-on-social-media/)
 
 ## Misc
 
