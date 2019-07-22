@@ -3,6 +3,7 @@
 [Community Pulse](http://communitypulse.io/)    
 [DevRel Radio](http://devrelrad.io/)
 
+------
 [Microsoft's Chloe Condon On all Things Developer Advocacy](https://player.fm/series/the-new-stack-makers/microsofts-chloe-condon-on-all-things-developer-advocacy)
 
 [Phil Hawksworth, Head of Developer Relations at Netlify](https://podcasts.apple.com/ie/podcast/season-1-episode-3-phil-hawksworth-head-developer-relations/id1436888604?i=1000425782085&utm_campaign=DevRel%2BWeekly&utm_medium=web&utm_source=DevRel_Weekly_66)
@@ -24,6 +25,8 @@
 [The Art of Developer Relations](https://thenewstack.io/the-art-of-developer-relations/)
 
 [Developer Advocacy Roundtable](https://commandlineheroes.simplecast.com/episodes/e40a3b0d-7a9b329b)
+
+[Tim Falls on Developer Relations, Open Source, Free Education and Ethics](https://www.infoq.com/podcasts/relations-education-ethics/)
 
 ## Videos
 
