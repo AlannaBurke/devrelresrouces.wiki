@@ -1,4 +1,5 @@
 ### General Developer Relations/Developer Advocacy
+[Why Orbit is better than Funnel for developer relations](https://developermode.com/blog/orbit-model-vs-funnel-for-developer-relations)
 
 [The Core Competencies of Developer Relations](https://medium.com/google-developers/the-core-competencies-of-developer-relations-f3e1c04c0f5b)  
 
@@ -27,6 +28,7 @@
 [Going Beyond ROI: Finding Balance in Developer Relations](https://devada.com/going-beyond-roi-finding-balance-in-developer-relations)
 
 ### Metrics and Marketing
+[Developer Relations And Data Science](https://www.krunchdata.io/2019/06/03/developer-relations-and-data-science)
 
 [KPIs and metrics for DevRel Programs](https://blog.bitergia.com/2019/05/28/kpis-and-metrics-for-devrel-programs/)
 
