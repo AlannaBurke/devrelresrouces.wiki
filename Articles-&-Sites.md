@@ -64,6 +64,7 @@
 [DevRel Engineer One: Building a Developer Relations Team from The Ground Up](https://dev.to/drnugent/devrel-engineer-1-building-a-developer-relations-team-from-the-ground-up-11o5)
 
 ### Communities & Community Management
+[5 Tips To Help Your New Community Succeed](https://blog.vanillaforums.com/community/the-5-tips-to-help-your-community-succeed)
 
 [What Members Want To See When They Suggest An Idea](https://www.feverbee.com/suggesting-ideas)
 
