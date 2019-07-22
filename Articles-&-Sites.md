@@ -104,6 +104,8 @@
 
 [The Best Practices for a Great Developer Experience (DX)](https://hackernoon.com/the-best-practices-for-a-great-developer-experience-dx-9036834382b0)
 
+[Preserving Laptop Stickers on MacBooks](https://grh.am/2019/preserving-laptop-stickers-on-macbooks/)
+
 
 ----------------------
 ## PDFs
@@ -116,7 +118,7 @@
 *form required to download
 
 ## Websites
-
+[100 Days of Developer eXperience](http://100daysdx.com/)
 [https://devrel.net/](https://devrel.net/)     
 [https://devrelcollective.fun/](https://devrelcollective.fun/)    
 [http://www.seecfp.com/](http://www.seecfp.com/)    
