@@ -89,11 +89,13 @@
 
 [Measuring developer evangelism: Rob Spectre at DevRelCon SF 2016](https://www.youtube.com/watch?v=fqmFmry9UqA&list=PLOY5WvYhE7ctonBvy6iOKerphZySapELG&index=5&t=0s)
 
+
 ### Social Media
 
 [10 Social Media Tips For Business 2019](https://www.youtube.com/watch?v=0Hznt_FCT70&list=PLOY5WvYhE7ctonBvy6iOKerphZySapELG&index=9&t=0s)
 
-### Documentation etc
+### Documentation, talks, etc
+[Confessions of a nervous public speaker](https://devrel.net/dev-rel/confessions-of-a-nervous-public-speaker)
 
 [Making Your Code Examples Shine - Larry Ullman - Write the Docs Portland 2018](https://www.youtube.com/watch?v=td15D2BLa4c&t=626s)
 
@@ -102,6 +104,8 @@
 [Write the Docs Portland 2017: Error Messages: Being Humble, Human, and Helpful... by Kate Voss](https://www.youtube.com/watch?v=gBBZUATL7Qo)
 
 ### Careers and Hiring
+[Building a diverse dev rel team](https://devrel.net/dev-rel/building-a-diverse-dev-rel-team-jen-sable-lopez)
+
 
 [Lizzie Siegle's Thoughts on Early in Career Dev Rel Roles - DevRel SF Meetup](https://www.youtube.com/watch?v=MnlAfVOVCaY&feature=youtu.be)
 
