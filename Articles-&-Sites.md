@@ -37,7 +37,8 @@
 [What to Measure and Why: How to Track Community Engagement](https://cmxhub.com/what-to-measure-and-why-how-to-track-community-engagement/)
 
 
-
+### Diversity & Inclusion
+[Building Blocks for an Innovative and Inclusive Developer Community: Part 1](https://www.heavybit.com/library/blog/building-blocks-for-an-innovative-and-inclusive-developer-community-part-1/) | [Part 2](https://www.heavybit.com/library/blog/building-blocks-for-an-innovative-and-inclusive-developer-community-part-2/)
 
 
 ### Tools
