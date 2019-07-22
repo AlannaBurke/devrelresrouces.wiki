@@ -24,6 +24,8 @@
 
 [Developer Relations is Developer Enablement](https://medium.com/devrel-life/developer-relations-is-developer-enablement-2182fa7510e7)
 
+[Going Beyond ROI: Finding Balance in Developer Relations](https://devada.com/going-beyond-roi-finding-balance-in-developer-relations)
+
 ### Metrics and Marketing
 
 [KPIs and metrics for DevRel Programs](https://blog.bitergia.com/2019/05/28/kpis-and-metrics-for-devrel-programs/)
@@ -53,13 +55,17 @@
 
 [Are you practicing - or considering practicing - Developer Evangelism or Advocacy?](https://leggetter.github.io/devrelometer/)
 
-### Careers
+### Careers & Hiring
 
 [How to transition into a Developer Relations career](https://opensource.com/article/19/3/developer-relations-career)
 
 [Defining a career path for Developer Relations](https://slack.engineering/defining-a-career-path-for-developer-relations-cf70257352dd)
 
+[DevRel Engineer One: Building a Developer Relations Team from The Ground Up](https://dev.to/drnugent/devrel-engineer-1-building-a-developer-relations-team-from-the-ground-up-11o5)
+
 ### Communities & Community Management
+
+[What Members Want To See When They Suggest An Idea](https://www.feverbee.com/suggesting-ideas)
 
 [Building a Brand Advocacy Program](https://tessakriesel.com/community/building-a-brand-advocacy-program)
 
@@ -116,6 +122,8 @@
 [The Best Practices for a Great Developer Experience (DX)](https://hackernoon.com/the-best-practices-for-a-great-developer-experience-dx-9036834382b0)
 
 [Preserving Laptop Stickers on MacBooks](https://grh.am/2019/preserving-laptop-stickers-on-macbooks/)
+
+[Open Source Documentation: Why Is It a Good Idea?](https://blog.usejournal.com/open-source-documentation-why-is-it-a-good-idea-396950e18cfc)
 
 
 ----------------------
