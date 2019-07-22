@@ -118,7 +118,7 @@
 *form required to download
 
 ## Websites
-[100 Days of Developer eXperience](http://100daysdx.com/)
+[100 Days of Developer eXperience](http://100daysdx.com/)     
 [https://devrel.net/](https://devrel.net/)     
 [https://devrelcollective.fun/](https://devrelcollective.fun/)    
 [http://www.seecfp.com/](http://www.seecfp.com/)    
