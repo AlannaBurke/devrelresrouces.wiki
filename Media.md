@@ -36,12 +36,18 @@
 
 [Microsoft's Chloe Condon On all Things Developer Advocacy](https://player.fm/series/the-new-stack-makers/microsofts-chloe-condon-on-all-things-developer-advocacy)
 #### Frontier:
+[Technical Evangelism as the voice of building, shipping, and operationalizing better software](https://shows.pippa.io/frontier/episodes/technical-evangelism-as-the-voice-of-building-shipping-and-o)
+
 [DevRel and community building for authentic relationships](https://www.gun.io/frontier/2019/episode-80)
 
 [Technical Evangelism as the voice of building, shipping, and operationalizing better software](https://www.gun.io/frontier/2019/episode-52)
 
 [How to be a developer advocate without being an Instagram model](https://shows.pippa.io/frontier/episodes/how-to-be-a-developer-advocate-without-being-an-instagram-mo)
+
+
+
 ## Videos
+[Kelsey Hightower’s approach to developer relations](https://devrel.net/dev-rel/kelsey-hightowers-approach-to-developer-relations)
 
 [Reactive versus proactive strategies for developer relations -Jessica West](https://www.youtube.com/watch?v=zRvruORDsiw)
 
