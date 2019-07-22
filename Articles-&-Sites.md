@@ -92,6 +92,8 @@
 
 [One Year as A Developer Advocate](https://www.compoundtheory.com/one-year-as-a-developer-advocate/)
 
+[A year in developer relations](https://www.knutmelvaer.no/blog/2019/07/a-year-in-developer-relations/)    
+
 ### Conferences
 
 [The Ultimate Guide To Memorable Tech Talks](https://medium.com/@nnja/the-ultimate-guide-to-memorable-tech-talks-e7c350778d4b)
