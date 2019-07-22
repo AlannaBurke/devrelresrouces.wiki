@@ -20,8 +20,6 @@
 
 [The Role of Credibility in Community Management](http://www.communitysignal.com/the-role-of-credibility-in-community-management/)
 
-[What Makes Real People Care About Your Social Media](http://socialpros.libsyn.com/what-makes-real-people-care-about-your-social-media)
-
 [The Art of Developer Relations](https://thenewstack.io/the-art-of-developer-relations/)
 
 [Developer Advocacy Roundtable](https://commandlineheroes.simplecast.com/episodes/e40a3b0d-7a9b329b)
@@ -44,15 +42,9 @@
 
 [Developer secrets your customers want to tell you … if only you’ll listen -- Matt Asay at DevXcon](https://www.youtube.com/watch?v=MOWBQCC8-M8)
 
-[Making Your Code Examples Shine - Larry Ullman - Write the Docs Portland 2018](https://www.youtube.com/watch?v=td15D2BLa4c&t=626s)
-
-[Measuring the impact of your documentation - Liam Keegan](https://www.youtube.com/watch?v=48Ga-0_39-o)
-
 [Measuring developer relations: Rey Bango](https://www.youtube.com/watch?v=NRTUA0cSMnQ)
 
 [Building positive developer support experiences](https://www.youtube.com/watch?v=EWI8jMlT_Vc)
-
-[Write the Docs Portland 2017: Error Messages: Being Humble, Human, and Helpful... by Kate Voss](https://www.youtube.com/watch?v=gBBZUATL7Qo)
 
 [Open source events and business strategy - Leslie Hawthorn & Laura Czajkowski at DevXcon 2018](https://www.youtube.com/watch?v=jnidMExmIcc)
 
@@ -66,8 +58,36 @@
 
 [Sustainable developer relations](https://devrel.net/strategy-and-metrics/sustainable-developer-relations-matthew-revell)
 
-[Lizzie Siegle's Thoughts on Early in Career Dev Rel Roles - DevRel SF Meetup](https://www.youtube.com/watch?v=MnlAfVOVCaY&feature=youtu.be)
-
 [Providing context for developer learning](https://devrel.net/developer-experience/providing-context-for-developer-learning)
 
+[Building the next developer experiences - Romain Huet at DevXcon 2018](https://www.youtube.com/watch?v=v03CKxhol8Q&list=PLOY5WvYhE7ctonBvy6iOKerphZySapELG&index=2&t=0s)
+
+[Developer Relations: Advocates, Evangelists, and Avocados - Gluecon 2019 Keynote by Mary Thengvall](https://www.youtube.com/watch?v=yclAwQuHGt8&list=PLOY5WvYhE7ctonBvy6iOKerphZySapELG&index=3&t=0s)
+
+[Why developer relations programmes fail: Mike Stowe](https://www.youtube.com/watch?v=pjyUMCHriRo&list=PLOY5WvYhE7ctonBvy6iOKerphZySapELG&index=6&t=0s)
+
+[Open source and the dev rel origin myth -- Simon Phipps -- DevRelCon London 2018](https://www.youtube.com/watch?v=zIsxnneDDns&list=PLOY5WvYhE7ctonBvy6iOKerphZySapELG&index=8&t=0s)
+
 [Organic Growth and Platform Adoption](https://www.heavybit.com/library/blog/organic-growth-and-platform-adoption/)
+
+[Measuring developer evangelism: Rob Spectre at DevRelCon SF 2016](https://www.youtube.com/watch?v=fqmFmry9UqA&list=PLOY5WvYhE7ctonBvy6iOKerphZySapELG&index=5&t=0s)
+
+### Social Media
+
+[10 Social Media Tips For Business 2019](https://www.youtube.com/watch?v=0Hznt_FCT70&list=PLOY5WvYhE7ctonBvy6iOKerphZySapELG&index=9&t=0s)
+
+### Documentation etc
+
+[Making Your Code Examples Shine - Larry Ullman - Write the Docs Portland 2018](https://www.youtube.com/watch?v=td15D2BLa4c&t=626s)
+
+[Measuring the impact of your documentation - Liam Keegan](https://www.youtube.com/watch?v=48Ga-0_39-o)
+
+[Write the Docs Portland 2017: Error Messages: Being Humble, Human, and Helpful... by Kate Voss](https://www.youtube.com/watch?v=gBBZUATL7Qo)
+
+### Careers and Hiring
+
+[Lizzie Siegle's Thoughts on Early in Career Dev Rel Roles - DevRel SF Meetup](https://www.youtube.com/watch?v=MnlAfVOVCaY&feature=youtu.be)
+
+[Building Dev Rel Teams, with Justin Johnson, Bear Douglas, Jade Wang, and Tim Falls](https://www.youtube.com/watch?v=mH8nmMxhHoc&list=PLOY5WvYhE7ctonBvy6iOKerphZySapELG&index=4&t=0s)
+
+[Program Manager Interview](https://www.youtube.com/watch?v=Uk70uQkPf-I&list=PLOY5WvYhE7ctonBvy6iOKerphZySapELG&index=7&t=0s)
