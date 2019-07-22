@@ -36,6 +36,8 @@
 
 [What to Measure and Why: How to Track Community Engagement](https://cmxhub.com/what-to-measure-and-why-how-to-track-community-engagement/)
 
+[39 Online Community Stats You Should Know in 2019](https://blog.higherlogic.com/online-community-stats-you-should-know)
+
 
 ### Diversity & Inclusion
 [Building Blocks for an Innovative and Inclusive Developer Community: Part 1](https://www.heavybit.com/library/blog/building-blocks-for-an-innovative-and-inclusive-developer-community-part-1/) | [Part 2](https://www.heavybit.com/library/blog/building-blocks-for-an-innovative-and-inclusive-developer-community-part-2/)
@@ -78,8 +80,6 @@
 [Newbie Myth Busting: 13 Assumptions About Community Management](https://cmxhub.com/newbie-myth-busting-13-assumptions-about-community-management/)
 
 [Ten networking strategies for community managers](https://medium.com/@raynamharris/ten-networking-strategies-for-community-managers-d8eed1acd040)
-
-[39 Online Community Stats You Should Know in 2019](https://blog.higherlogic.com/online-community-stats-you-should-know)
 
 [Best practices for community engagement](https://www.raphkoster.com/2019/02/11/best-practices-for-community-engagement/)
 
