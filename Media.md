@@ -28,6 +28,8 @@
 
 [Tim Falls on Developer Relations, Open Source, Free Education and Ethics](https://www.infoq.com/podcasts/relations-education-ethics/)
 
+[What's in a Name? the Various Titles Within Developer Relations](http://communitypulse.io/37-whats-in-name/)
+
 ## Videos
 
 [Reactive versus proactive strategies for developer relations -Jessica West](https://www.youtube.com/watch?v=zRvruORDsiw)
