@@ -38,6 +38,8 @@
 
 
 
+
+
 ### Tools
 
 [Why does a DevRel need more than marketing analytics tools?](https://blog.bitergia.com/2019/02/19/why-does-a-devrel-need-more-than-marketing-analytics-tools/)
@@ -81,6 +83,8 @@
 [Understanding the Sense of Community and Continuance Intention in Virtual Communities: The Role of Commitment and Type of Community](https://journals.sagepub.com/doi/abs/10.1177/0894439319859590)    
 
 [Five Myths of Community Design](https://medium.com/the-coral-project/by-andrew-losowsky-head-of-coral-365c441521490)    
+
+[Community Management Basics: 8 Tips For Onboarding New Members](https://blog.vanillaforums.com/community/on-boarding-new-community-members-successfully)
 
 ### Personal Stories
 
