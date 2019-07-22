@@ -96,11 +96,13 @@
 
 [A year in developer relations](https://www.knutmelvaer.no/blog/2019/07/a-year-in-developer-relations/)    
 
-### Conferences
+### Conferences & Presenting
 
 [The Ultimate Guide To Memorable Tech Talks](https://medium.com/@nnja/the-ultimate-guide-to-memorable-tech-talks-e7c350778d4b)
 
 [Things not to say on stage at a tech event](https://christianheilmann.com/2016/07/06/things-not-to-say-on-stage-at-a-tech-event/)
+
+[Train the Trainer! A Collection of 50 Posts For You!](https://356labs.com/blog/train-the-trainer-collection-50-posts-for-you/)
 
 ## Social Media
 
@@ -126,8 +128,12 @@
 *form required to download
 
 ## Websites
-[100 Days of Developer eXperience](http://100daysdx.com/)     
+[100 Days of Developer eXperience](http://100daysdx.com/)      
+
 [https://devrel.net/](https://devrel.net/)     
-[https://devrelcollective.fun/](https://devrelcollective.fun/)    
+
+[https://devrelcollective.fun/](https://devrelcollective.fun/)   
+ 
 [http://www.seecfp.com/](http://www.seecfp.com/)    
+
 [https://medium.com/devrel-life](https://medium.com/devrel-life)    
