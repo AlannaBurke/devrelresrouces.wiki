@@ -30,6 +30,8 @@
 
 [What's in a Name? the Various Titles Within Developer Relations](http://communitypulse.io/37-whats-in-name/)
 
+[EP 22: How Asana Got Community Buy-In, Feedback, Ambassadors & More](https://bevylabs.com/pod/22/)
+
 ## Videos
 
 [Reactive versus proactive strategies for developer relations -Jessica West](https://www.youtube.com/watch?v=zRvruORDsiw)
