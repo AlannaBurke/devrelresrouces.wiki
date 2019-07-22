@@ -62,3 +62,12 @@
 
 [Connecting dev rel and product - Bear Douglas at DevXcon](https://www.youtube.com/watch?v=XJhwhC3bwkw)
 
+[Tips for growing and nurturing developer communities -- Katie Penn](https://devrel.net/dev-rel/tips-for-growing-and-nurturing-developer-communities-katie-penn)
+
+[Sustainable developer relations](https://devrel.net/strategy-and-metrics/sustainable-developer-relations-matthew-revell)
+
+[Lizzie Siegle's Thoughts on Early in Career Dev Rel Roles - DevRel SF Meetup](https://www.youtube.com/watch?v=MnlAfVOVCaY&feature=youtu.be)
+
+[Providing context for developer learning](https://devrel.net/developer-experience/providing-context-for-developer-learning)
+
+[Organic Growth and Platform Adoption](https://www.heavybit.com/library/blog/organic-growth-and-platform-adoption/)
