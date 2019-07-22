@@ -14,3 +14,7 @@
 [Christie Russell](https://twitter.com/_russellish)    
 [Rohit Kumar Guha](https://twitter.com/RohitGuha96)     
 [Brian Oblinger](https://twitter.com/brianoblinger)     
+[Venessa Paech](https://twitter.com/venessapaech)    
+[Marc DiPasquale](https://twitter.com/Mrc0113)        
+[Sarah-Jane Morris](https://twitter.com/SarahJaneMorris)     
+[Rachel Happe](https://twitter.com/rhappe)    
