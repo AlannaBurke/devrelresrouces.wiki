@@ -78,6 +78,10 @@
 
 [The 7P’s of Community — A Simple Framework for Building Belonging](https://cmxhub.com/the-7ps-of-community/)
 
+[Understanding the Sense of Community and Continuance Intention in Virtual Communities: The Role of Commitment and Type of Community](https://journals.sagepub.com/doi/abs/10.1177/0894439319859590)    
+
+[Five Myths of Community Design](https://medium.com/the-coral-project/by-andrew-losowsky-head-of-coral-365c441521490)    
+
 ### Personal Stories
 
 [A day in the life of a Developer Advocate for Google Cloud Platform](https://medium.com/google-cloud/a-day-in-the-life-of-a-developer-advocate-for-google-cloud-platform-fe681c8645cf)
