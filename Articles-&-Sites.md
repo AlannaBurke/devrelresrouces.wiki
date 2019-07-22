@@ -56,6 +56,8 @@
 
 ### Communities & Community Management
 
+[Building a Brand Advocacy Program](https://tessakriesel.com/community/building-a-brand-advocacy-program)
+
 [Measure the Value of Contribution, Not the Value of Community](https://cmxhub.com/measure-the-value-of-contribution-not-the-value-of-community/)
 
 [Follow The North Star: Creating a Community Team Mission Statement](https://cmxhub.com/follow-the-north-star-creating-a-community-team-mission-statement/)
