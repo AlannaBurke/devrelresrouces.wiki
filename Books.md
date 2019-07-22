@@ -12,5 +12,7 @@
 
 [The Art of Community](https://www.jonobacon.com/books/artofcommunity/)
 
-[The Indispensable Community: Why Some Brand Communities Thrive When Others Perish](https://www.amazon.com/Indispensable-Community-Communities-Thrive-Others/dp/1947635107/ref=as_li_ss_tl?keywords=The+Indispensable+Community&qid=1562892972&s=gateway&sr=8-1&linkCode=sl1&tag=persea-20&linkId=7fd9750ffc1bca10cfba5059ed3f8501&language=en_US)
+[The Indispensable Community: Why Some Brand Communities Thrive When Others Perish](https://www.amazon.com/Indispensable-Community-Communities-Thrive-Others/dp/1947635107/)
+
+[The Tyranny of Metrics](https://www.amazon.com/Tyranny-Metrics-Jerry-Z-Muller/dp/0691174954/)
 
